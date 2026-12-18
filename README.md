@@ -13,9 +13,8 @@ Instead of relying on traditional sleep scores and punitive mechanisms, Sleepet 
 
 | Resource | Link |
 | :--- | :--- |
-| Live Interactive Prototype | [Launch Sleepet](https://zheruiiii.github.io/Sleepet/) |
-| High-Fidelity UI/UX Design | [Explore Figma Design](https://www.figma.com/design/wL0dEDwxixjr25vdROZULV/Capstone-high-fi?node-id=0-1) |
-| Demo Video | [Watch Project Demo](./Demo_video.mp4) |
+| Live Interactive Prototype | [https://zheruiiii.github.io/Sleepet/](https://zheruiiii.github.io/Sleepet/) |
+| High-Fidelity UI/UX Design | [https://www.figma.com/design/wL0dEDwxixjr25vdROZULV/Capstone-high-fi?node-id=0-1)](https://www.figma.com/design/wL0dEDwxixjr25vdROZULV/Capstone-high-fi?node-id=0-1) |
 
 ---
 
