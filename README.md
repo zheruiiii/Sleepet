@@ -66,18 +66,10 @@ Customize virtual pets, bedtime schedules, wake-up times, and personal preferenc
 
 ---
 
-## 🛠 Tools & Technologies
-
-**Research & Design**
-
-- Figma
-- User Research
-- Thematic Analysis
-- Interaction Design
-- Usability Testing
 
 **Prototyping & Development**
 
+- Figma
 - HTML
 - CSS
 - JavaScript
@@ -104,29 +96,4 @@ Customize virtual pets, bedtime schedules, wake-up times, and personal preferenc
 
 ---
 
-## ⚙️ Technical Implementation
-
-The web prototype includes:
-
-- Animated onboarding and splash screens based on the original Figma designs.
-- Interactive pet selection and preference settings.
-- A draggable 24-hour sleep schedule dial with 30-minute increments and precise time editing.
-- Bottom sheets, sliders, save/cancel actions, and navigation states.
-- Weekly and daily sleep report visualizations.
-- Motion effects and reduced-motion fallbacks.
-- Morning feedback and routine interactions.
-
-Additional implementation details and design validation can be found in [design-qa.md](./design-qa.md).
-
-### Prototype Limitations
-
-This repository contains a front-end interactive prototype, not a production application.
-
-- Sleep reports use fixed Figma sample data rather than live sleep measurements.
-- Account information and uploaded photos remain in the current browser session.
-- No backend service or live Apple Health integration is connected.
-- Sound playback and selected support settings are not implemented in this iteration.
-- Unity-based AR exploration is part of the broader capstone project rather than a fully integrated feature of this web prototype.
-
----
 
