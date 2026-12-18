@@ -92,7 +92,7 @@ Customize virtual pets, bedtime schedules, wake-up times, and personal preferenc
 ### Direct Preview Links
 
 - [Weekly Sleep Report](https://zheruiiii.github.io/Sleepet/?preview=weekly)
-- [Wake-up effect showcase] (https://zheruiiii.github.io/Sleepet-Wake-Showcase/)
+- [Wake-up effect showcase](https://zheruiiii.github.io/Sleepet-Wake-Showcase/)
 
 ---
 
