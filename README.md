@@ -20,7 +20,9 @@ Instead of relying on traditional sleep scores and punitive mechanisms, Sleepet 
 
 ## Demo Video
 
-https://github.com/user-attachments/assets/6e8dfe9e-e7b9-4595-bdd0-8bf88512a95b
+[![Watch the Sleepet Demo](https://img.youtube.com/vi/oTqB4M04mx0/0.jpg)](https://youtu.be/oTqB4M04mx0)
+
+[Watch the Sleepet demo on YouTube](https://youtu.be/oTqB4M04mx0)
 
 ---
 
