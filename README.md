@@ -1,27 +1,133 @@
-# Sleepet interactive prototype
 
-live demo: https://zheruiiii.github.io/Sleepet/
+# 🐾 Sleepet
 
-Open `index.html` in a browser. The first screen is the local onboarding flow: animated splash → account → companion choice → personalisation → creating state → Meet → Home. Use the Me icon on Home to return to Preferences.
+### A Low-Pressure Virtual Pet Companion for Better Sleep Habits
 
-The updated onboarding frames are based on Figma nodes `264:808`, `264:559`, `264:523`, `264:501`, `264:481`, and `264:471`. All local UI text uses the `PingFang SC` font stack. The splash uses the supplied Symbol/letter SVGs under `assets/onboarding/splash/`, keeps the Account group on the same 4-second timeline, and includes a reduced-motion fallback. `sleepet_1.svg` and `sleepet_2.svg` are retained as the start/end wordmark spacing references.
+Sleepet is a research-driven Human–Computer Interaction (HCI) capstone project that explores how virtual pet companionship and augmented reality can support healthier sleep habits.
 
-The demo covers the Preferences page, schedule bottom sheet, pet-selection bottom sheet, scrolling, slider state, and save/cancel/backdrop interactions. From Home, choose “Ready to sleep” for the sleep monitor and wake-up flow; the morning routine and tomorrow-planning screens then return to Home.
+Instead of relying on traditional sleep scores and punitive mechanisms, Sleepet provides gentle emotional support throughout the sleep–wake journey, encouraging users to establish healthier routines without additional pressure.
 
-The 24-hour dial uses the supplied `assets/clock/` layers. Drag either endpoint to adjust bedtime or wake-up time; the endpoint snaps to 30-minute increments and updates the summary above the dial. The time sheet remains available for precise minute-level edits.
+---
 
-Sound playback, Preview, Privacy & data, Accessibility, and other support destinations are intentionally left out for this iteration.
+## 🔗 Project Showcase
 
-This is a front-end prototype only: account values and uploaded photos stay in the current browser session and are not sent to a backend.
+| Resource | Link |
+| :--- | :--- |
+| Live Interactive Prototype | [Launch Sleepet](https://zheruiiii.github.io/Sleepet/) |
+| High-Fidelity UI/UX Design | [Explore Figma Design](https://www.figma.com/design/wL0dEDwxixjr25vdROZULV/Capstone-high-fi?node-id=0-1) |
+| Demo Video | [Watch Project Demo](./Demo_video.mp4) |
 
-## Sleep reports
+---
 
-The moon icon on Home and Preferences opens the weekly report. Tap any day/column for its daily report, use the arrows to change the displayed period, or select a date from the period pill. The daily back button returns to the same week. The wake-up screen's “Check last night’s sleep data” opens the fixed daily example and can return to morning feedback.
 
-Reports always display fixed Figma presentation data, independent of stored sessions, sleep timers, preferences, and the demo query parameter. Weekly values: 3/7 nights, 4/7 mornings, average bedtime 12:21 am, average sleep 7h 45m. The seven bar heights are fixed at 87/99/77/87/87/99/99 px; the average reference is fixed 47.5 px below the plot top. Daily values: 8h 10m, 11:50 pm–8:00 am, Deep 1h 50m, Light 4h 20m, REM 2h 00m. The initial date range is September 7–13, 2026; changing dates changes the labels, not the example values.
+## 💡 Design Motivation
 
-The top Home and TEST + buttons have been removed. The bottom navigation remains available. Existing browser history is not deleted or read by the fixed report view. Watch/Apple Health integration is explanatory UI, not a live connection.
+Many existing sleep applications focus heavily on tracking, numerical scores, and performance-based feedback. These approaches can create additional pressure for users who already struggle with unhealthy sleep habits.
 
-Reports use Figma weekly frame 53:378 and daily-without-watch frame 53:324, with original artwork in assets/reports/. Motion follows the Unity 480 ms entrance, staggered cards and growing chart columns, with a reduced-motion fallback.
+Sleepet reimagines sleep management through low-pressure companionship, using a personalized virtual pet to encourage positive behavioural changes without punishment or guilt.
 
-Open index.html?preview=weekly or index.html?preview=daily for direct previews. No build or package installation is required.
+The project explores three core design principles:
+
+- Emotional companionship rather than performance pressure.
+- Gentle encouragement rather than punitive feedback.
+- Personalized interactions rather than repetitive sleep-tracking experiences.
+
+---
+
+## ✨ Key Features
+
+### Virtual Pet Companionship
+Create and personalize a virtual companion that provides emotional support throughout the day. The broader capstone concept also explores AR-based pet interactions.
+
+### Wind-Down Experience
+Encourage users to gradually transition into bedtime through a calming and supportive interactive experience.
+
+### Sleep & Wake-Up Flow
+Experience a simulated sleep-monitoring process and receive gentle morning feedback through changing natural landscapes.
+
+### Morning Routine
+Build positive daily habits through customizable activities such as drinking water, stretching, and reviewing daily plans.
+
+### Sleep Reports
+Explore weekly and daily sleep reports through interactive charts and date selection.
+
+### Personalized Preferences
+Customize virtual pets, bedtime schedules, wake-up times, and personal preferences.
+
+---
+
+## 👩‍💻 My Contributions
+
+- Conducted literature reviews, online questionnaires, and semi-structured user interviews.
+- Applied thematic analysis to identify user needs and translate research findings into design opportunities.
+- Designed high-fidelity Figma prototypes for the sleep–wake journey and personalized user interactions.
+- Developed interactive prototype animations with AI-assisted coding tools and contributed to GitHub-based collaboration.
+- Participated in Unity AR prototype testing and interaction refinement.
+- Conducted think-aloud usability testing and iterated the design based on qualitative feedback.
+
+---
+
+## 🛠 Tools & Technologies
+
+**Research & Design**
+
+- Figma
+- User Research
+- Thematic Analysis
+- Interaction Design
+- Usability Testing
+
+**Prototyping & Development**
+
+- HTML
+- CSS
+- JavaScript
+- Unity
+- Augmented Reality
+- Codex
+- GitHub Pages
+
+---
+
+
+### Prototype Navigation
+
+- Complete the onboarding flow to create a personalized virtual pet.
+- Select the Me icon on Home to access Preferences.
+- Choose “Ready to sleep” to experience the sleep and wake-up flow.
+- Complete the morning routine and tomorrow-planning activities to return to Home.
+- Select the moon icon to explore weekly and daily sleep reports.
+
+### Direct Preview Links
+
+- [Weekly Sleep Report](https://zheruiiii.github.io/Sleepet/?preview=weekly)
+- [Daily Sleep Report](https://zheruiiii.github.io/Sleepet/?preview=daily)
+
+---
+
+## ⚙️ Technical Implementation
+
+The web prototype includes:
+
+- Animated onboarding and splash screens based on the original Figma designs.
+- Interactive pet selection and preference settings.
+- A draggable 24-hour sleep schedule dial with 30-minute increments and precise time editing.
+- Bottom sheets, sliders, save/cancel actions, and navigation states.
+- Weekly and daily sleep report visualizations.
+- Motion effects and reduced-motion fallbacks.
+- Morning feedback and routine interactions.
+
+Additional implementation details and design validation can be found in [design-qa.md](./design-qa.md).
+
+### Prototype Limitations
+
+This repository contains a front-end interactive prototype, not a production application.
+
+- Sleep reports use fixed Figma sample data rather than live sleep measurements.
+- Account information and uploaded photos remain in the current browser session.
+- No backend service or live Apple Health integration is connected.
+- Sound playback and selected support settings are not implemented in this iteration.
+- Unity-based AR exploration is part of the broader capstone project rather than a fully integrated feature of this web prototype.
+
+---
+
