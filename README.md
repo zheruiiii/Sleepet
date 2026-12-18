@@ -18,6 +18,14 @@ Instead of relying on traditional sleep scores and punitive mechanisms, Sleepet 
 
 ---
 
+## Demo Video
+
+https://github.com/user-attachments/assets/6e8dfe9e-e7b9-4595-bdd0-8bf88512a95b
+
+---
+
+
+
 
 ## 💡 Design Motivation
 
