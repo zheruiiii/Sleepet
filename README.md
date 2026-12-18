@@ -55,19 +55,7 @@ Customize virtual pets, bedtime schedules, wake-up times, and personal preferenc
 
 ---
 
-## 👩‍💻 My Contributions
-
-- Conducted literature reviews, online questionnaires, and semi-structured user interviews.
-- Applied thematic analysis to identify user needs and translate research findings into design opportunities.
-- Designed high-fidelity Figma prototypes for the sleep–wake journey and personalized user interactions.
-- Developed interactive prototype animations with AI-assisted coding tools and contributed to GitHub-based collaboration.
-- Participated in Unity AR prototype testing and interaction refinement.
-- Conducted think-aloud usability testing and iterated the design based on qualitative feedback.
-
----
-
-
-**Prototyping & Development**
+## Prototyping & Development
 
 - Figma
 - HTML
@@ -80,14 +68,6 @@ Customize virtual pets, bedtime schedules, wake-up times, and personal preferenc
 
 ---
 
-
-### Prototype Navigation
-
-- Complete the onboarding flow to create a personalized virtual pet.
-- Select the Me icon on Home to access Preferences.
-- Choose “Ready to sleep” to experience the sleep and wake-up flow.
-- Complete the morning routine and tomorrow-planning activities to return to Home.
-- Select the moon icon to explore weekly and daily sleep reports.
 
 ### Direct Preview Links
 
